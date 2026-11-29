@@ -1,3 +1,13 @@
+## 0.1.11
+
+### Fix
+
+- Restored `typescript` `6.0.3`. `0.1.10` shipped `typescript` `7.0.2`, which
+  `typedoc` cannot load, so the CLI failed on start with
+  `Cannot read properties of undefined (reading 'PropertyDeclaration')`.
+- Added `.ncurc` rejecting `typescript`, so the release script's `ncu -u` can no
+  longer move it outside the range `typedoc` supports.
+
 ## 0.1.10
 
 ### Change

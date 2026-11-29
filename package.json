@@ -1,6 +1,6 @@
 {
 	"name": "@playform/document",
-	"version": "0.1.10",
+	"version": "0.1.11",
 	"private": false,
 	"description": "Document 📃",
 	"keywords": [
@@ -44,7 +44,7 @@
 		"typedoc-plugin-remove-references": "0.0.6",
 		"typedoc-plugin-rename-defaults": "0.7.3",
 		"typedoc-plugin-zod": "1.4.3",
-		"typescript": "7.0.2"
+		"typescript": "6.0.3"
 	},
 	"devDependencies": {
 		"@playform/build": "0.3.5",
