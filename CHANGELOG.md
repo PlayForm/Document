@@ -1,3 +1,16 @@
+## 0.1.10
+
+### Change
+
+- Updated dependencies:
+    - Bump `commander` from 14.0.3 to 15.1.0
+    - Bump `typedoc` from 0.28.19 to 0.28.20
+    - Bump `@playform/build` from 0.3.2 to 0.3.5
+    - Bump `@types/node` from 25.9.1 to 26.6.11
+- Added `typescript` `6.0.3` as a dependency. `typedoc` resolves TypeScript as
+  a peer and cannot load TypeScript 7, so the version handed to it has to stay
+  inside its supported range.
+
 ## 0.1.9
 
 ### Change
